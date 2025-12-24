@@ -1,0 +1,280 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: rgba(224, 255, 255, 0.4);
+  color: black;
+}
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 25px;
+  background-color: pink;
+  color: black;
+}
+.navbar img {
+  border-radius: 50px;
+  width: 100px;
+  height: auto;
+}
+.navbar h1 {
+  font-size: 30px;
+}
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+.navbar ul li a {
+  text-decoration: none;
+  color: black;
+  font-size: 20px;
+}
+.navbar ul li a:hover {
+  color: rgb(255, 0, 0);
+}
+.navbar input {
+  padding: 8px;
+  border-radius: 6px;
+}
+.navbar button {
+  padding: 8px 15px;
+  background-color: rgb(255, 0, 0);
+  border-radius: 4px;
+  cursor: pointer;
+}
+.navbar button:hover {
+  background-color: rgba(224, 255, 255, 0.4);
+  color: black;
+}
+
+.hero {
+  width: 100%;
+  height: 700px;   
+  position: relative;
+  overflow: hidden;
+  background-color: pink;
+  display: flex;
+  align-items: center;
+}
+
+/* Hide radio buttons */
+.hero input {
+  display: none;
+}
+
+.slides {
+  width: 300%;
+  height: 100%;
+  display: flex;
+  transition: 0.6s ease-in-out;
+}
+
+.slide {
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* IMAGE FIX */
+.slide img {
+  width: 90%;
+  height: 550px;        
+  object-fit: cover;     
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+
+
+/* TEXT FIX */
+.slide h1 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.slide p {
+  max-width: 600px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* SLIDE MOVEMENT */
+#slide1:checked ~ .slides {
+  margin-left: 0;
+}
+#slide2:checked ~ .slides {
+  margin-left: -100%;
+}
+#slide3:checked ~ .slides {
+  margin-left: -200%;
+}
+
+/* ARROWS */
+.navigation {
+  position: absolute;
+  top: 50%;
+  width: 100%;
+  display: none;
+  justify-content: space-between;
+  padding: 0 20px;
+  transform: translateY(-50%);
+}
+
+.navigation label {
+  font-size: 28px;
+  cursor: pointer;
+  background: red;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 50%;
+}
+
+/* SHOW CORRECT ARROWS */
+#slide1:checked ~ .n2,
+#slide2:checked ~ .n3,
+#slide3:checked ~ .navigation {
+  display: flex;
+}
+
+
+.Searchbooks {
+  background-color: pink;
+  padding: 30px;
+  text-align: center;
+}
+
+.Searchbooks h1 {
+  margin-bottom: 15px;
+}
+.Searchbooks input {
+  padding: 15px;
+  width: 300px;
+  border-radius: 10px;
+  border: 2px solid rgb(255, 0, 0);
+}
+.Searchbooks button {
+  padding: 15px 30px;
+  background-color: rgb(255, 0, 0);
+  color: #fff;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.Searchbooks button:hover {
+  background-color: rgba(224, 255, 255, 0.4);
+  color: black;
+}
+.availablebooks {
+  display: flex;
+  justify-content: space-around;
+  padding: 40px;
+}
+.availablebooksitems {
+  width: 30%;
+  background-color: pink;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+.availablebooksitems img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+}
+.availablebooksitems h1 {
+  margin: 10px 0;
+}
+.availablebooksitems p {
+  margin: 8px 0;
+}
+.availablebooksitems button {
+  padding: 6px 10px;
+  margin: 5px 3px;
+
+  border-radius: 4px;
+  background-color: rgb(255, 0, 0);
+  color: #fff;
+  cursor: pointer;
+}
+.availablebooksitems button:hover {
+  background-color: rgba(224, 255, 255, 0.4);
+  color: black;
+}
+.about {
+  padding: 40px;
+  background-color: pink;
+  text-align: center;
+}
+
+.about h1 {
+  margin-bottom: 30px;
+}
+
+
+.about div {
+  width: 30%;
+  display: inline-block;
+  background-color: rgba(255, 255, 255, 0.6);
+  margin: 10px;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+.about div img {
+  width: 80px;
+  height: 80px;
+  margin-bottom: 10px;
+  border-radius: 50%;
+}
+
+.about div h1 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.about div p {
+  font-size: 14px;
+}
+
+footer {
+  background-color: pink;
+  color: black;
+  padding: 30px;
+  text-align: center;
+}
+footer ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin: 15px 0;
+}
+footer ul li a {
+  color: black;
+  text-decoration: none;
+}
+footer button {
+  padding: 8px 12px;
+  margin: 5px;
+  border-radius: 4px;
+  cursor: pointer;
+  background-color: rgb(255, 0, 0);
+  color: #fff;
+}
+footer button:hover {
+  background-color: rgba(224, 255, 255, 0.4);
+  color: black;
+}
+footer hr {
+  margin: 15px 0;
+}

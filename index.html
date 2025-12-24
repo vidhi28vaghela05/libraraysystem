@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>library system</title>
-    <link rel="stylesheet" href="inde.css">
+    <link rel="stylesheet" href="index.css">
   </head>
   <body>
     <header class="navbar">
@@ -23,38 +23,50 @@
       <button>Search</button>
     </header>
     <br /><br /><br />
-    <section class="herosection">
-      <div class="herosectionitem">
-        <img src="logo.png" alt="img 1" />
-        <h1>V V library</h1>
-        <p>
-          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Architecto
-          perferendis, velit obcaecati est omnis sapiente blanditiis quibusdam
-          similique aut, sequi dolor, nesciunt possimus nisi consectetur maxime
-          repudiandae vel vero culpa.
-        </p>
-      </div>
-      <div class="herosectionitem">
-        <img src="logo.png" alt="img 1" />
-        <h1>books details</h1>
-        <p>
-          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Architecto
-          perferendis, velit obcaecati est omnis sapiente blanditiis quibusdam
-          similique aut, sequi dolor, nesciunt possimus nisi consectetur maxime
-          repudiandae vel vero culpa.
-        </p>
-      </div>
-      <div class="herosectionitem">
-        <img src="logo.png" alt="img 1" />
-        <h1>About as</h1>
-        <p>
-          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Architecto
-          perferendis, velit obcaecati est omnis sapiente blanditiis quibusdam
-          similique aut, sequi dolor, nesciunt possimus nisi consectetur maxime
-          repudiandae vel vero culpa.
-        </p>
-      </div>
-    </section>
+<section class="hero">
+
+  <input type="radio" name="slider" id="slide1" checked>
+  <input type="radio" name="slider" id="slide2">
+  <input type="radio" name="slider" id="slide3">
+
+  <div class="slides">
+    <div class="slide s1">
+      <img src="homebg.jpeg" alt="">
+      <h1>V V Library</h1>
+      <p>Welcome to our digital library system.</p>
+    </div>
+
+    <div class="slide s2">
+      <img src="homebg.jpeg" alt="">
+      <h1>Books Details</h1>
+      <p>Find thousands of books easily.</p>
+    </div>
+
+    <div class="slide s3">
+      <img src="homebg.jpeg" alt="">
+      <h1>About Us</h1>
+      <p>Learn more about our library.</p>
+    </div>
+  </div>
+
+  
+  <div class="navigation">
+    <label for="slide1">❮</label>
+    <label for="slide2">❯</label>
+  </div>
+
+  <div class="navigation n2">
+    <label for="slide1">❮</label>
+    <label for="slide3">❯</label>
+  </div>
+
+  <div class="navigation n3">
+    <label for="slide2">❮</label>
+    <label for="slide1">❯</label>
+  </div>
+
+</section>
+
     <br /><br /><br />
     <section class="Searchbooks">
       <div>
@@ -144,7 +156,7 @@
         <li><a href="#">Home</a></li>
         <li><a href="#">Books</a></li>
         <li><a href="#">Management</a></li>
-        <li><a href="#">Help></a></li>
+        <li><a href="#">Help</a></li>
         <li><a href="#">About</a></li>
         <li><a href="#">Contect</a></li>
         <li><a href="#">Login/Sign Up</a></li>
